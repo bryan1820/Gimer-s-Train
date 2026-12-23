@@ -1,0 +1,9 @@
+{
+  "itemGroup.gimerstrains": "Gimer's Trains",
+  "item.gimerstrains.railway_manual": "Manuel ferroviaire",
+  "gimerstrains.configuration.title": "Configuration de Gimer's Trains",
+  "gimerstrains.configuration.section.gimerstrains.common.toml": "Configuration de Gimer's Trains",
+  "gimerstrains.configuration.section.gimerstrains.common.toml.title": "Configuration de Gimer's Trains",
+  "gimerstrains.configuration.maxTrainLength": "Longueur maximale d'un train",
+  "gimerstrains.configuration.consumeFuel": "Les locomotives consomment du carburant"
+}
