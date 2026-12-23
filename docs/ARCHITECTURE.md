@@ -35,7 +35,7 @@ Les voies ont une largeur d'un bloc. Les véhicules restent centrés sur cette v
 | `networking` | Synchronisation |
 | `client` | Rendus et HUD |
 
-La phase 2 remplit `rails`, `trains`, `locomotives` et le rendu de la locomotive à vapeur. Les autres paquets seront remplis ensuite.
+La phase 3 remplit `rails`, `trains`, `locomotives` et le rendu de la locomotive à vapeur. Les autres paquets seront remplis ensuite.
 
 Le suivi de voie lit la forme du rail, avance le long de la courbe ou de la pente, puis passe au rail suivant par la sortie correspondante. La locomotive se conduit avec les touches avant et arrière, consomme charbon ou bois et de l'eau, et s'arrête sur la voie de freinage ou la voie de gare.
 
@@ -46,4 +46,4 @@ Le suivi de voie lit la forme du rail, avance le long de la courbe ou de la pent
 
 ## Outils
 
-Le MCP Blockbench n'était pas connecté au démarrage du projet. Les modèles seront des fichiers `.bbmodel` locaux, ouvrables dans Blockbench.
+Le MCP Blockbench n'était pas connecté. Les modèles sont des fichiers `.bbmodel` locaux, ouvrables dans Blockbench. La locomotive à vapeur utilise une texture 256×256, six roues et deux bielles animées. Les voies ont des textures distinctes pour la ligne droite, et la voie standard a une texture de courbe.

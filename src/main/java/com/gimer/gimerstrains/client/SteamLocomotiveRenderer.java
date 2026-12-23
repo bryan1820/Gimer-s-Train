@@ -32,7 +32,7 @@ public class SteamLocomotiveRenderer extends EntityRenderer<SteamLocomotiveEntit
         super.extractRenderState(entity, state, partialTicks);
         state.yRot = entity.getYRot(partialTicks);
         state.xRot = entity.getXRot(partialTicks);
-        state.wheelAngle = (entity.tickCount + partialTicks) * entity.getSpeed() * 4.0F;
+        state.wheelAngle = entity.getWheelAngle(partialTicks);
     }
 
     @Override
