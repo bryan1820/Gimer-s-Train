@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "gimerstrains:track",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    " T ",
+    "TRT",
+    " T "
+  ],
+  "result": {
+    "id": "gimerstrains:brake_track",
+    "count": 4
+  }
+}

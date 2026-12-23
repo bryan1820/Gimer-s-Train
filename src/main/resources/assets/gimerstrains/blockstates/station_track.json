@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "shape=north_south": {
+      "model": "gimerstrains:block/station_track"
+    },
+    "shape=east_west": {
+      "model": "gimerstrains:block/station_track",
+      "y": 90
+    },
+    "shape=ascending_east": {
+      "model": "gimerstrains:block/station_track_raised_ne",
+      "y": 90
+    },
+    "shape=ascending_west": {
+      "model": "gimerstrains:block/station_track_raised_sw",
+      "y": 90
+    },
+    "shape=ascending_north": {
+      "model": "gimerstrains:block/station_track_raised_ne"
+    },
+    "shape=ascending_south": {
+      "model": "gimerstrains:block/station_track_raised_sw"
+    }
+  }
+}

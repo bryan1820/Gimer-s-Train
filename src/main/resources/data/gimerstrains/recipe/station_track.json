@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "gimerstrains:track",
+    "G": "minecraft:gold_ingot"
+  },
+  "pattern": [
+    " T ",
+    "TGT",
+    " T "
+  ],
+  "result": {
+    "id": "gimerstrains:station_track",
+    "count": 4
+  }
+}

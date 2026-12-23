@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "gimerstrains:track",
+    "gimerstrains:station_track",
+    "gimerstrains:brake_track",
+    "gimerstrains:booster_track"
+  ]
+}

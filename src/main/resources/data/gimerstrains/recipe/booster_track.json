@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "T": "gimerstrains:track",
+    "C": "minecraft:copper_ingot",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "CTC",
+    "TRT",
+    "CTC"
+  ],
+  "result": {
+    "id": "gimerstrains:booster_track",
+    "count": 4
+  }
+}

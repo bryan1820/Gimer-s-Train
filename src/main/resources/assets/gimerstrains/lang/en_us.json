@@ -1,0 +1,15 @@
+{
+  "itemGroup.gimerstrains": "Gimer's Trains",
+  "item.gimerstrains.railway_manual": "Railway Manual",
+  "item.gimerstrains.steam_locomotive": "Small Steam Locomotive",
+  "block.gimerstrains.track": "Track",
+  "block.gimerstrains.station_track": "Station Track",
+  "block.gimerstrains.brake_track": "Brake Track",
+  "block.gimerstrains.booster_track": "Booster Track",
+  "entity.gimerstrains.steam_locomotive": "Small Steam Locomotive",
+  "gimerstrains.configuration.title": "Gimer's Trains Config",
+  "gimerstrains.configuration.section.gimerstrains.common.toml": "Gimer's Trains Config",
+  "gimerstrains.configuration.section.gimerstrains.common.toml.title": "Gimer's Trains Config",
+  "gimerstrains.configuration.maxTrainLength": "Maximum train length",
+  "gimerstrains.configuration.consumeFuel": "Locomotives consume fuel"
+}
