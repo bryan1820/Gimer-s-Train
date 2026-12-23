@@ -6,7 +6,7 @@ version="${mod_version}"
 displayName="${mod_name}"
 authors="Gimer"
 description='''
-Gimer's Trains is a railway mod. This build loads the mod, its creative tab, and the railway manual. Tracks and trains arrive in later phases.
+Gimer's Trains adds railway tracks and a small steam locomotive. Place track, set the locomotive on it, add coal or wood plus water, then drive with forward and back.
 '''
 
 [[dependencies.${mod_id}]]

@@ -1,6 +1,12 @@
 {
   "itemGroup.gimerstrains": "Gimer's Trains",
   "item.gimerstrains.railway_manual": "Manuel ferroviaire",
+  "item.gimerstrains.steam_locomotive": "Petite locomotive à vapeur",
+  "block.gimerstrains.track": "Voie",
+  "block.gimerstrains.station_track": "Voie de gare",
+  "block.gimerstrains.brake_track": "Voie de freinage",
+  "block.gimerstrains.booster_track": "Voie de propulsion",
+  "entity.gimerstrains.steam_locomotive": "Petite locomotive à vapeur",
   "gimerstrains.configuration.title": "Configuration de Gimer's Trains",
   "gimerstrains.configuration.section.gimerstrains.common.toml": "Configuration de Gimer's Trains",
   "gimerstrains.configuration.section.gimerstrains.common.toml.title": "Configuration de Gimer's Trains",

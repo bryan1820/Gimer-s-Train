@@ -2,8 +2,10 @@ package com.gimer.gimerstrains;
 
 import org.slf4j.Logger;
 
+import com.gimer.gimerstrains.gametest.ModGameTests;
 import com.gimer.gimerstrains.registration.ModBlocks;
 import com.gimer.gimerstrains.registration.ModCreativeTabs;
+import com.gimer.gimerstrains.registration.ModEntities;
 import com.gimer.gimerstrains.registration.ModItems;
 import com.mojang.logging.LogUtils;
 
@@ -23,12 +25,14 @@ public class GimerTrains {
 
         ModBlocks.BLOCKS.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
+        ModEntities.ENTITIES.register(modEventBus);
         ModCreativeTabs.CREATIVE_MODE_TABS.register(modEventBus);
+        ModGameTests.TEST_FUNCTIONS.register(modEventBus);
 
         modContainer.registerConfig(ModConfig.Type.COMMON, GimerTrainsConfig.SPEC);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
-        LOGGER.info("Gimer's Trains {} loaded for Minecraft {}", "0.1.0", "26.1.2");
+        LOGGER.info("Gimer's Trains loaded for Minecraft 26.1.2");
     }
 }

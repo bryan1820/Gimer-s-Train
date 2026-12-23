@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:copper_ingot",
+    "F": "minecraft:furnace",
+    "B": "minecraft:iron_block"
+  },
+  "pattern": [
+    "ICI",
+    "IFI",
+    "BBB"
+  ],
+  "result": {
+    "id": "gimerstrains:steam_locomotive",
+    "count": 1
+  }
+}

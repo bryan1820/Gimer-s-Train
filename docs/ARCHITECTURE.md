@@ -35,7 +35,9 @@ Les voies ont une largeur d'un bloc. Les véhicules restent centrés sur cette v
 | `networking` | Synchronisation |
 | `client` | Rendus et HUD |
 
-Les paquets encore vides seront remplis dans les phases suivantes.
+La phase 2 remplit `rails`, `trains`, `locomotives` et le rendu de la locomotive à vapeur. Les autres paquets seront remplis ensuite.
+
+Le suivi de voie lit la forme du rail, avance le long de la courbe ou de la pente, puis passe au rail suivant par la sortie correspondante. La locomotive se conduit avec les touches avant et arrière, consomme charbon ou bois et de l'eau, et s'arrête sur la voie de freinage ou la voie de gare.
 
 ## Ressources
 

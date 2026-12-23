@@ -3,8 +3,8 @@
 | Phase | Contenu | État |
 | --- | --- | --- |
 | 1 | Architecture, environnement, compilation | Terminée : `./gradlew build` et chargement serveur vérifiés |
-| 2 | Voie et première locomotive à vapeur | À faire |
-| 3 | Modèles 3D et textures de la première version | À faire |
+| 2 | Voie et première locomotive à vapeur | Terminée : voies, locomotive à vapeur, conduite, combustible et eau vérifiés par tests de jeu |
+| 3 | Modèles 3D et textures de la première version | À faire : les modèles de la phase 2 sont en place, le passage Blockbench reste à faire |
 | 4 | Wagons et attelages | À faire |
 | 5 | Carburants et énergie | À faire |
 | 6 | Gares et stations | À faire |

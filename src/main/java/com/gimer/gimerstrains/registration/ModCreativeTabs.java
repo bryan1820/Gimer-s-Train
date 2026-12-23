@@ -17,8 +17,15 @@ public final class ModCreativeTabs {
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.gimerstrains"))
                     .withTabsBefore(CreativeModeTabs.SPAWN_EGGS)
-                    .icon(() -> ModItems.RAILWAY_MANUAL.get().getDefaultInstance())
-                    .displayItems((parameters, output) -> output.accept(ModItems.RAILWAY_MANUAL.get()))
+                    .icon(() -> ModItems.STEAM_LOCOMOTIVE.get().getDefaultInstance())
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModItems.RAILWAY_MANUAL.get());
+                        output.accept(ModItems.TRACK.get());
+                        output.accept(ModItems.STATION_TRACK.get());
+                        output.accept(ModItems.BRAKE_TRACK.get());
+                        output.accept(ModItems.BOOSTER_TRACK.get());
+                        output.accept(ModItems.STEAM_LOCOMOTIVE.get());
+                    })
                     .build());
 
     private ModCreativeTabs() {
