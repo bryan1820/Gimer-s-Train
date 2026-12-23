@@ -45,6 +45,7 @@ public class SteamLocomotiveEntity extends VehicleEntity {
 
     private boolean forward = true;
     private boolean reversing;
+    private float wheelAngle;
 
     public SteamLocomotiveEntity(EntityType<? extends SteamLocomotiveEntity> type, Level level) {
         super(type, level);
@@ -64,10 +65,9 @@ public class SteamLocomotiveEntity extends VehicleEntity {
     @Override
     public void tick() {
         super.tick();
+        this.wheelAngle += this.getSpeed() * 4.0F;
         if (!this.level().isClientSide()) {
             this.serverTick();
-        } else if (this.getFuel() > 0 && this.getWater() > 0 && this.tickCount % 4 == 0) {
-            this.level().addParticle(ParticleTypes.CAMPFIRE_COSY_SMOKE, this.getX(), this.getY() + 1.35D, this.getZ(), 0.0D, 0.04D, 0.0D);
         }
     }
 
@@ -123,8 +123,8 @@ public class SteamLocomotiveEntity extends VehicleEntity {
             }
         }
 
-        if (this.level() instanceof ServerLevel server && this.getFuel() > 0 && this.getWater() > 0 && this.tickCount % 8 == 0) {
-            server.sendParticles(ParticleTypes.CAMPFIRE_COSY_SMOKE, this.getX(), this.getY() + 1.4D, this.getZ(), 1, 0.05D, 0.02D, 0.05D, 0.01D);
+        if (this.hasPower() && this.tickCount % 6 == 0) {
+            this.spawnSmoke();
         }
 
         this.setDeltaMovement(Vec3.ZERO);
@@ -206,8 +206,33 @@ public class SteamLocomotiveEntity extends VehicleEntity {
     }
 
     @Override
+    public boolean isClientAuthoritative() {
+        return false;
+    }
+
+    @Override
+    protected boolean isLocalClientAuthoritative() {
+        return false;
+    }
+
+    @Override
     protected Vec3 getPassengerAttachmentPoint(Entity passenger, EntityDimensions dimensions, float partialTick) {
-        return new Vec3(0.0D, 0.85D, 0.35D);
+        // Local +Z is the locomotive nose. The cab sits toward the rear, so the seat uses negative Z.
+        return new Vec3(0.0D, 0.91D, -0.62D).yRot(-this.getYRot() * ((float) Math.PI / 180.0F));
+    }
+
+    private void spawnSmoke() {
+        if (!(this.level() instanceof ServerLevel server)) {
+            return;
+        }
+        float yaw = this.getYRot() * ((float) Math.PI / 180.0F);
+        double forwardX = -Math.sin(yaw);
+        double forwardZ = Math.cos(yaw);
+        double x = this.getX() + forwardX * 0.72D;
+        double y = this.getY() + 1.42D;
+        double z = this.getZ() + forwardZ * 0.72D;
+        // Rise from the chimney so the cab window stays clear.
+        server.sendParticles(ParticleTypes.LARGE_SMOKE, x, y, z, 1, 0.01D, 0.12D, 0.01D, 0.04D);
     }
 
     @Override
@@ -239,6 +264,10 @@ public class SteamLocomotiveEntity extends VehicleEntity {
 
     public float getSpeed() {
         return this.entityData.get(DATA_SPEED);
+    }
+
+    public float getWheelAngle(float partialTick) {
+        return this.wheelAngle + this.getSpeed() * 4.0F * partialTick;
     }
 
     public void setSpeed(float speed) {

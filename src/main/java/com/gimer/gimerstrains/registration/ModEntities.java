@@ -16,7 +16,7 @@ public final class ModEntities {
                     "steam_locomotive",
                     SteamLocomotiveEntity::new,
                     MobCategory.MISC,
-                    builder -> builder.sized(0.98F, 1.2F).eyeHeight(0.9F).clientTrackingRange(10).updateInterval(1)
+                    builder -> builder.sized(0.98F, 2.3F).eyeHeight(1.6F).clientTrackingRange(10).updateInterval(1)
             );
 
     private ModEntities() {
